@@ -1,0 +1,7 @@
+D:\PerpleVS\QLDSHocSinhLINQ\QLDSHocSinhLINQ\bin\Debug\QLDSHocSinhLINQ.exe.config
+D:\PerpleVS\QLDSHocSinhLINQ\QLDSHocSinhLINQ\bin\Debug\QLDSHocSinhLINQ.exe
+D:\PerpleVS\QLDSHocSinhLINQ\QLDSHocSinhLINQ\bin\Debug\QLDSHocSinhLINQ.pdb
+D:\PerpleVS\QLDSHocSinhLINQ\QLDSHocSinhLINQ\obj\Debug\QLDSHocSinhLINQ.csproj.AssemblyReference.cache
+D:\PerpleVS\QLDSHocSinhLINQ\QLDSHocSinhLINQ\obj\Debug\QLDSHocSinhLINQ.csproj.CoreCompileInputs.cache
+D:\PerpleVS\QLDSHocSinhLINQ\QLDSHocSinhLINQ\obj\Debug\QLDSHocSinhLINQ.exe
+D:\PerpleVS\QLDSHocSinhLINQ\QLDSHocSinhLINQ\obj\Debug\QLDSHocSinhLINQ.pdb
